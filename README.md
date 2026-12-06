@@ -181,6 +181,6 @@ Month-to-month customers using Fiber internet, paying via UPI/Debit Card, and ha
 
 ## Author
 
-**Ashish Jadhav** <br>
+**Om Jagtap** <br>
 Aspiring Data Analyst <br>
 Skills: Python | SQL | Power BI | Statistics | Data Visualization
