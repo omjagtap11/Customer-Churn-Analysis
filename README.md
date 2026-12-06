@@ -8,13 +8,13 @@ This end-to-end analytics project uses Python, SQL, and Power BI and delivers a 
 
 ## 2] Objectives
 
-- Identify key factors influencing customer churn
+- Identify key factors influencing customer churn.
 
-- Analyze churn behavior across contracts, payments, tenure, and services
+- Analyze churn behavior across contracts, payments, tenure, and services.
 
-- Build an interactive dashboard for decision-makers
+- Build an interactive dashboard for decision-makers.
 
-- Provide data-driven business recommendations to reduce churn
+- Provide data-driven business recommendations to reduce churn.
 
 ## 3] Dataset Overview
 
